@@ -1,3 +1,5 @@
+import warnings
+warnings.filterwarnings("ignore", message="Pydantic serializer warnings")
 import os
 import sys
 from datetime import datetime
